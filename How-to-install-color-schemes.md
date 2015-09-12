@@ -1,0 +1,1 @@
+I use [base-16-vim](https://github.com/chriskempson/base16-vim) for vim, and [base16-shell](https://github.com/chriskempson/base16-shell) they must be used together to avoid artifacts.
